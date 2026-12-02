@@ -1,7 +1,9 @@
-# AI Proxy Project (`sentinel-ai-proxy`)
+# AI Proxy Project (`sentinel-ai-proxy`) OUTDATED README
 
-A lightweight, asynchronous proxy server for local LLM interactions designed to inspect traffic, prevent prompt injections, and block unauthorized model behaviors.
+A lightweight, asynchronous proxy server for local LLM interactions designed to inspect traffic, prevent common prompt injection phrases, and block unauthorized model behaviors.
 
+
+Currently working on an containerization update along with some actual documentation. Its giving some issues so bear with me!
 ---
 
 ## Project Phases & Architecture
@@ -29,18 +31,6 @@ A lightweight, asynchronous proxy server for local LLM interactions designed to 
 4. Start proxy server: `cargo run`
 
 - Optional -> Install dependencies for Python scripts: `pip install -r requirements.txt`
-
-## Roadmap
-- [x] Phase 1: Python baseline & local LLM integration (hello_ai.py)
-- [ ] Phase 2: Rust-based core proxy engine (sent-prox)
-  - [x] Axum HTTP server baseline & TCP socket binding
-  - [x] Strongly-typed ChatReq JSON serialization/deserialization
-  - [ ] Outbound HTTP request forwarding to Ollama via reqwest
-  - [ ] Response handling & streaming back to client
-- [ ] Phase 3: Input/Output Security & Filtering Layer
-  - [ ] System prompt injection detection
-  - [ ] Keyword sanitization & response policy enforcement
-  - [ ] Request logging and metrics middleware
 
 
 
